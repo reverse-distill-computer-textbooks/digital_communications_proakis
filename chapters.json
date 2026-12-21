@@ -1,0 +1,117 @@
+[
+  {
+    "file": "README.md",
+    "title": "Digital Communications study guide",
+    "part": "Overview"
+  },
+  {
+    "file": "ch01.md",
+    "title": "01. Building a digital link",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch02.md",
+    "title": "02. Coordinates and statistics for waveforms",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch03.md",
+    "title": "03. Mapping messages into waveforms",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch04.md",
+    "title": "04. Reliable decisions in Gaussian noise",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch05.md",
+    "title": "05. Choosing phase and clock alignment",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch06.md",
+    "title": "06. Information, compression, and reliable rates",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch07.md",
+    "title": "07. Redundancy in fixed-size blocks",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch08.md",
+    "title": "08. Coding with memory and graphs",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch09.md",
+    "title": "09. Signaling and recovery with channel memory",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch10.md",
+    "title": "10. Adaptive recovery when taps are unknown",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch11.md",
+    "title": "11. Parallel channels and multicarrier modulation",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch12.md",
+    "title": "12. Spreading in baseband link models",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch13.md",
+    "title": "13. Random channels and waveform choices",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch14.md",
+    "title": "14. Rates and redundancy under fading",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch15.md",
+    "title": "15. Links with antenna arrays",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch16.md",
+    "title": "16. Sharing a communications link",
+    "part": "Chapters"
+  },
+  {
+    "file": "chA.md",
+    "title": "Appendix A. Matrix tools for receivers",
+    "part": "Appendices"
+  },
+  {
+    "file": "chB.md",
+    "title": "Appendix B. Binary errors across several observations",
+    "part": "Appendices"
+  },
+  {
+    "file": "chC.md",
+    "title": "Appendix C. Phase errors after adaptation",
+    "part": "Appendices"
+  },
+  {
+    "file": "chD.md",
+    "title": "Appendix D. Covariance square roots",
+    "part": "Appendices"
+  },
+  {
+    "file": "examples.md",
+    "title": "Runnable examples",
+    "part": "Companion"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "Sources and edition checks",
+    "part": "Companion"
+  }
+]

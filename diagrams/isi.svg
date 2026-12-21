@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 205" role="img" aria-labelledby="t d">
+<title id="t">Two-tap observation model</title><desc id="d">Current and previous symbols contribute to each sample.</desc>
+<rect width="700" height="205" rx="20" fill="#edf4f8"/>
+<g fill="#132c41" font-family="sans-serif" font-size="20">
+<text x="36" y="37">The same symbol contributes to two samples</text>
+<text x="40" y="88">x[k]</text><text x="40" y="158">x[k−1]</text>
+<text x="195" y="88">× a</text><text x="195" y="158">× b</text>
+<text x="390" y="120">+</text><text x="487" y="119">predicted sample k</text></g>
+<g fill="none" stroke="#17686a" stroke-width="3"><path d="M102 81h70m66 0h77l61 24m-274 46h70m66 0h77l61-26m47-11h47"/><circle cx="396" cy="113" r="23"/></g>
+</svg>
